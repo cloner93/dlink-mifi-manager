@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مدیریت مودم D-Link</string>
+    <string name="widget_battery_label">وضعیت کلی مودم جیبی</string>
+    <string name="widget_battery_desc">نمایش شارژ باتری، تعداد دستگاه‌های متصل، آنتن، وضعیت دیتا و حجم مصرفی مودم</string>
+</resources>
